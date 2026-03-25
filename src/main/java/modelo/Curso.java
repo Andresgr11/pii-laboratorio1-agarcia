@@ -37,7 +37,7 @@ public class Curso {
 
     @Override
     public String toString() {
-        return codigo + " | " + nombre + " | " + profesor.getNombre() + " | " + 
-               grupo.getNumero() + " | " + estudiantes.getEstudiantes();
+        return codigo + " | " + nombre + " | " + profesor.getNombre() + " | Estudiantes: " +
+               estudiantes.getEstudiantes() + " | Grupo: " + grupo.getNumero();
     }
 }

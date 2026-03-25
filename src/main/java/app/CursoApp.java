@@ -27,7 +27,7 @@ public class CursoApp extends Application {
 
     @Override
     public void start(Stage stage) {
-        Label lblTitulo = new Label("Gestor de Cursos");
+        Label lblTitulo = new Label("Gestor de Cursos UNA");
         lblTitulo.getStyleClass().add("titulo");
 
         TextField txtCodigo = new TextField();
